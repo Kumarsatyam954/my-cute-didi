@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#fff0f5">
+  <meta name="description" content="A birthday celebration made with love for Nishu Didi.">
+  <title>Happy Birthday Nishu Didi ❤️</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Dancing+Script:wght@600;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css?v=3">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="curtain-reveal" id="curtainReveal" aria-hidden="true">
+    <div class="curtain-panel curtain-left"></div><div class="curtain-panel curtain-right"></div>
+    <div class="curtain-center"><span class="curtain-smile">😊</span><strong>A little magic for Nishu Didi</strong><small>Let the celebration begin!</small></div>
+  </div>
+  <div class="birthday-gate" id="birthdayGate" role="dialog" aria-modal="true" aria-labelledby="gateTitle">
+    <div class="gate-card">
+      <div class="gate-icon">🎀</div>
+      <p class="card-eyebrow">A little secret is waiting</p>
+      <h2 id="gateTitle">Nishu Didi's Birthday Surprise</h2>
+      <p>Enter your special birth year to open your celebration.</p>
+      <div class="pin-dots" id="pinDots" aria-label="Four digit PIN">○ ○ ○ ○</div>
+      <div class="pin-pad" id="pinPad" aria-label="PIN keypad">
+        <button type="button" data-digit="1">1</button><button type="button" data-digit="2">2</button><button type="button" data-digit="3">3</button>
+        <button type="button" data-digit="4">4</button><button type="button" data-digit="5">5</button><button type="button" data-digit="6">6</button>
+        <button type="button" data-digit="7">7</button><button type="button" data-digit="8">8</button><button type="button" data-digit="9">9</button>
+        <button type="button" data-action="clear">⌫</button><button type="button" data-digit="0">0</button><button type="button" data-action="enter">♥</button>
+      </div>
+      <div class="wrong-pin-sad" id="wrongPinSad" aria-live="assertive" aria-hidden="true"><span>😢</span><strong>Oops! Wrong password</strong><small>Try again, Didi 💗</small></div>
+      <p class="gate-hint" id="gateHint" aria-live="polite">Hint: Your birth year has four digits</p>
+    </div>
+  </div>
+  <div class="hearts" id="hearts" aria-hidden="true"></div>
+
+  <header class="hero" id="top">
+    <div class="hero-inner">
+      <p class="eyebrow">A special day for a special person</p>
+      <p class="hero-kicker">A little celebration made with love</p>
+      <h1>Happy Birthday<br><span>Nishu Didi</span> <span class="title-heart">♥</span></h1>
+      <p class="hero-text">Aaj ka din sirf aapke naam. Lots of love, happiness and surprises! 💗</p>
+
+      <div class="countdown-card">
+        <p class="card-eyebrow">The celebration begins in</p>
+        <h2>Birthday Countdown 🎂</h2>
+        <div id="countdown" class="countdown" aria-live="polite">
+          <div class="time-unit"><strong>--</strong><span>Days</span></div>
+          <div class="time-unit"><strong>--</strong><span>Hours</span></div>
+          <div class="time-unit"><strong>--</strong><span>Minutes</span></div>
+          <div class="time-unit"><strong>--</strong><span>Seconds</span></div>
+        </div>
+        <p class="date-note">11 December 2026 · A day just for you</p>
+      </div>
+
+      <button class="primary-btn" type="button" data-complete="welcome">
+        Start the Celebration <span aria-hidden="true">✨</span>
+      </button>
+      <p class="scroll-note">Scroll down to discover your surprises ↓</p>
+    </div>
+    <div class="hero-decoration deco-one" aria-hidden="true">♡</div>
+    <div class="hero-decoration deco-two" aria-hidden="true">✦</div>
+    <div class="hero-decoration deco-three" aria-hidden="true">♡</div>
+    <div class="birthday-balloons" aria-hidden="true"><span>🎈</span><span>🎈</span><span>🎈</span></div>
+  </header>
+
+  <main>
+    <section class="surprise-boxes" aria-labelledby="surpriseBoxesTitle">
+      <div class="section-heading">
+        <span class="section-number">Four little surprises</span>
+        <h2 id="surpriseBoxesTitle">Choose Your Birthday Surprise 🎁</h2>
+        <p>Har box mein ek special moment hai, Didi. Last box mein party treats! 💗</p>
+      </div>
+      <div class="surprise-box-grid">
+        <button class="surprise-box first-surprise-box" id="openBoxOne" type="button"><span class="box-emoji">🎁</span><strong>Box 01</strong><span>A magical message</span><em>Tap to open ✨</em></button>
+        <button class="surprise-box" id="openBoxTwo" type="button"><span class="box-emoji">📸</span><strong>Box 02</strong><span>Our memories</span><em>Tap to open 💞</em></button>
+        <button class="surprise-box" id="openBoxThree" type="button"><span class="box-emoji">🎂</span><strong>Box 03</strong><span>3D cake cutting</span><em>Tap to open ✨</em></button>
+        <button class="surprise-box party-box" id="openBoxFour" type="button"><span class="box-emoji">🍔</span><strong>Box 04</strong><span>Your food party!</span><em>5 tasty treats inside 🎉</em></button>
+      </div>
+    </section>
+    <section class="section" id="welcome">
+      <div class="section-heading">
+        <span class="section-number">Surprise 01</span>
+        <h2>A little message for you 💖</h2>
+        <p>Because you deserve all the happiness in the world.</p>
+      </div>
+      <div class="message-card">
+        <div class="card-flower" aria-hidden="true">🌷</div>
+        <p>Dear Nishu Didi, aap meri life ki bahut special person hain. Aap hamesha khush rahiye, haste rahiye aur aapke saare dreams poore hon. Aaj ka din aapke liye dher saari khushiyan lekar aaye!</p>
+        <p class="soft-signature">With lots and lots of love ❤️</p>
+      </div>
+    </section>
+
+    <section class="section section-tint locked-surprise" id="gallery" aria-hidden="true">
+      <div class="section-heading">
+        <span class="section-number">Surprise 02</span>
+        <h2>Our Beautiful Memories 📸</h2>
+        <p>Some moments are always special. Tap any photo to see it bigger.</p>
+      </div>
+      <div class="gallery-window" aria-label="Auto-scrolling photo gallery">
+        <div class="gallery-track" id="galleryTrack">
+          <img src="assets/photos/photo1.jpg" alt="A beautiful memory with Nishu Didi" loading="lazy">
+          <img src="assets/photos/photo2.jpg" alt="A beautiful memory with Nishu Didi" loading="lazy">
+          <img src="assets/photos/photo3.jpg" alt="A beautiful memory with Nishu Didi" loading="lazy">
+          <img src="assets/photos/photo4.jpg" alt="A beautiful memory with Nishu Didi" loading="lazy">
+          <img src="assets/photos/photo5.jpg" alt="A beautiful memory with Nishu Didi" loading="lazy">
+          <img src="assets/photos/photo6.jpg" alt="A beautiful memory with Nishu Didi" loading="lazy">
+          <img src="assets/photos/photo7.jpg" alt="A beautiful memory with Nishu Didi" loading="lazy">
+          <img src="assets/photos/photo8.jpg" alt="A beautiful memory with Nishu Didi" loading="lazy">
+        </div>
+      </div>
+      <button class="secondary-btn" type="button" data-complete="gallery">I Saw Our Memories ❤️</button>
+    </section>
+
+    <section class="section" id="cake">
+      <div class="section-heading">
+        <span class="section-number">Surprise 03</span>
+        <h2>Time to Cut the Cake! 🎂</h2>
+        <p>Make a wish, Didi. This cake is all yours!</p>
+      </div>
+      <div class="cake-stage">
+        <div class="cake" id="cakeGraphic" aria-label="3D pink birthday cake">
+          <div class="candle"><div class="flame"></div></div>
+          <div class="cake-half cake-half-left">
+            <div class="cake-top"></div>
+            <div class="cake-layer cake-layer-one"><i></i><i></i><i></i></div>
+            <div class="cake-layer cake-layer-two"></div>
+          </div>
+          <div class="cake-half cake-half-right">
+            <div class="cake-top"></div>
+            <div class="cake-layer cake-layer-one"><i></i><i></i><i></i></div>
+            <div class="cake-layer cake-layer-two"></div>
+          </div>
+          <div class="cake-plate"></div>
+          <div class="cake-sparkle sparkle-a">✦</div>
+          <div class="cake-sparkle sparkle-b">✧</div>
+          <div class="cake-knife" aria-hidden="true"></div>
+        </div>
+      </div>
+      <div class="cake-actions">
+        <button class="secondary-btn" id="blowCandleBtn" type="button">Blow the Candle 🕯️</button>
+        <button class="primary-btn" id="cutCakeBtn" type="button">Cut the Cake 🎂</button>
+      </div>
+      <p id="cakeMessage" class="result-message" aria-live="polite">Tap the button to cut your birthday cake!</p>
+    </section>
+
+    <section class="section section-tint locked-surprise" id="food" aria-hidden="true">
+      <div class="section-heading">
+        <span class="section-number">Surprise 04</span>
+        <h2>Your Food Treat Calendar 🍔</h2>
+        <p>Yeh saare treats meri taraf se. Dates yaad rakhiyega! 😋</p>
+      </div>
+      <div class="food-grid">
+        <article class="food-card"><img src="assets/food/chaat.jpg" alt="Chaat" loading="lazy"><div class="food-info"><h3>Chaat 😋</h3><p>25 December 2026</p></div></article>
+        <article class="food-card"><img src="assets/food/roll.jpg" alt="Roll" loading="lazy"><div class="food-info"><h3>Roll 🌯</h3><p>26 December 2026</p></div></article>
+        <article class="food-card"><img src="assets/food/gupchup.jpg" alt="Gupchup" loading="lazy"><div class="food-info"><h3>Gupchup 💛</h3><p>27 December 2026</p></div></article>
+        <article class="food-card"><img src="assets/food/burger.jpg" alt="Burger" loading="lazy"><div class="food-info"><h3>Burger 🍔</h3><p>29 December 2026</p></div></article>
+        <article class="food-card"><img src="assets/food/momos.jpg" alt="Momos" loading="lazy"><div class="food-info"><h3>Momos 🥟</h3><p>30 December 2026</p></div></article>
+      </div>
+      <div class="promise-card">
+        <span class="promise-icon">🤝</span>
+        <h3>My Promise</h3>
+        <p>Aap bas date yaad rakhna. Aapka favourite food khilane ki responsibility meri! ❤️</p>
+      </div>
+      <button class="secondary-btn" type="button" data-complete="food">I Accept Your Treat Promise 💝</button>
+    </section>
+
+    <section class="section" id="letter">
+      <div class="section-heading">
+        <span class="section-number">Surprise 05</span>
+        <h2>A Letter From My Heart 💌</h2>
+        <p>Some feelings are best shared from the heart.</p>
+      </div>
+      <article class="letter-card">
+        <div class="letter-stamp">♡</div>
+        <h3>Dear Nishu Didi,</h3>
+        <p>Aap sirf meri Didi nahi, balki meri life ka ek bahut precious part hain. Aapki smile hamesha aise hi bani rahe.</p>
+        <p>Main dua karta hoon ki aapki life happiness, success aur love se bhari rahe. Aapke har naye sapne ko ek nayi udaan mile.</p>
+        <p>Thank you for being such a wonderful Didi. Hamesha khush rahiye. Lots of love! ❤️</p>
+        <p class="signature">Your loving brother ❤️</p>
+      </article>
+      <button class="secondary-btn" type="button" data-complete="letter">I Read Your Letter 💌</button>
+    </section>
+
+    <section class="section hidden-surprise" id="secret" aria-hidden="true">
+      <div class="section-heading">
+        <span class="section-number">Surprise 06 — Secret!</span>
+        <h2>One Last Surprise For You 🎁</h2>
+        <p>You unlocked something special. This one comes straight from my heart.</p>
+
+      </div>
+      <div class="secret-card">
+        <div class="gift-icon" aria-hidden="true">🎁</div>
+        <h3>A Voice Message From Your Brother</h3>
+        <p>Saare surprises complete hone ke baad aapka personal voice message yahan unlock hoga. Play karne ke liye button dabaiye. ❤️</p>
+        <button class="primary-btn" id="playVoiceBtn" type="button">Play My Voice Message 🎙️</button>
+        <p id="voiceMessage" class="result-message" aria-live="polite"></p>
+
+      </div>
+    </section>
+
+    <section class="progress-section" aria-live="polite">
+      <p class="section-number">Your birthday journey</p>
+      <h2>Your Surprise Progress ✨</h2>
+      <p id="progressText">0 out of 5 surprises completed</p>
+      <div class="progress-bar"><div id="progressFill"></div></div>
+      <p id="unlockText">Complete all 5 surprises to unlock the secret voice message!</p>
+      <div class="progress-dots" id="progressDots" aria-hidden="true">
+        <span></span><span></span><span></span><span></span><span></span>
+      </div>
+    </section>
+  </main>
+
+  <div class="box-one-modal" id="boxOneModal" role="dialog" aria-modal="true" aria-label="First birthday surprise">
+    <button class="box-one-close" id="closeBoxOne" type="button" aria-label="Close">×</button>
+    <div class="box-one-card">
+      <p class="card-eyebrow">Surprise box 01 has opened!</p>
+      <h2>Someone brought a gift for you, Didi! 💗</h2>
+      <div class="mascot-hang-scene">
+        <img class="blue-cat-mascot" src="assets/blue-cat-mascot.png" alt="Cute blue cat mascot holding a hanging photo frame">
+        <div class="hanging-photo-frame"><span class="photo-string"></span><img src="assets/photos/photo7.jpg" alt="Nishu Didi's portrait"></div>
+      </div>
+      <p class="box-one-message">Doraemon-style magic delivery! Aapki smile hamesha aise hi chamakti rahe. Aap duniya ki sabse pyaari Didi hain! 🌷</p>
+      <button class="primary-btn" id="boxOneDone" type="button">Awww! Thank you 💕</button>
+    </div>
+  </div>
+
+  <footer>
+    <p class="footer-heart">Made with love ♥</p>
+    <h2>Once Again, Happy Birthday Nishu Didi!</h2>
+    <p>Lots of love, today and always — Your brother ❤️</p>
+  </footer>
+
+  <audio id="backgroundMusic" src="assets/music/phoolon-ka-taaron-ka.mp3" preload="none" loop></audio>
+  <audio id="voiceAudio" src="assets/audio/nishu-birthday-voice.m4a" preload="none"></audio>
+  <div class="music-control"><button id="musicBtn" type="button" aria-label="Play background music">▶ Play Music 🎵</button></div>
+
+  <div class="image-modal" id="imageModal" role="dialog" aria-modal="true" aria-label="Photo preview">
+    <button id="closeModal" type="button" aria-label="Close image">×</button>
+    <img id="modalImage" src="" alt="Enlarged memory">
+  </div>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
